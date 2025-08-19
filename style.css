@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #fcfcfc;
+    background: #050505;
+    margin: 0px;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+.header {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 1rem;
+    height: 3.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+span {
+    color: rgb(240, 236, 26);
+    transition: all 0.4s ease;
+}
+
+span:hover {
+
+    color: rgba(224, 20, 20);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+p {
+    font-size: 1.2rem;
+}
+
+
+.videoAd {
+    background: rgb(22, 22, 22);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.videoAdTitle {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.videoAdTexts {
+    margin-right: 5%;
+}
+
+.moviesTitle {
+    margin-bottom: 1rem;
+}
+
+.embedMovies {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+}
+
+.movies {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 3rem;
+}
+
+.embedMovies img {
+    opacity: 0.7;
+    height: 200px;
+    transition: all 0.4s ease;
+}
+
+.embedMovies img:hover {
+    opacity: 1.0;
+    z-index: -99;
+    box-shadow: -1px 0px 81px -16px rgba(255, 220, 220, 0.5);
+    -webkit-box-shadow: -1px 0px 81px -16px rgb(255, 220, 220, 0.5);
+    -moz-box-shadow: -1px 0px 81px -16px rgb(255, 220, 220, 0.5);
+}
+
